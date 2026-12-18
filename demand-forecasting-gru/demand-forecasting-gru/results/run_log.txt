@@ -1,0 +1,31 @@
+Data: 2022-01-01 -> 2025-12-31  |  8 items  |  11,688 rows
+Windows -> train 9,976 | val 672 | test 672
+epoch   1  train 0.3212  val 0.3128
+epoch   5  train 0.2519  val 0.2837
+epoch  10  train 0.2419  val 0.2711
+epoch  15  train 0.2260  val 0.2789
+early stop at epoch 18
+
+=== TEST RESULTS (last 90 days, 7-day-ahead forecasts) ===
+            item  GRU_RMSE  GRU_MAE  GRU_MAPE_%  Naive_RMSE  Naive_MAE  Naive_MAPE_%
+Basmati Rice 5kg     12.32     9.26       11.83       19.18      14.80         19.36
+           Bread     29.60    22.96       12.02       39.76      30.87         16.38
+      Chocolates     18.92    14.58       13.06       23.30      18.04         17.54
+  Cooking Oil 1L     16.40    12.25       10.27       24.19      20.28         17.83
+  Eggs (12 pack)     29.09    21.32       12.87       42.44      33.28         21.02
+       Ice Cream      9.52     7.32       22.47       10.51       8.20         24.17
+       Milk (1L)     39.26    32.29       11.68       57.21      45.84         17.09
+   Soft Drink 2L     13.36    11.23       13.27       19.43      15.26         17.34
+       ALL ITEMS     23.22    16.40       13.43       32.86      23.32         18.84
+
+=== NEXT 7-DAY DEMAND FORECAST ===
+date              2026-01-01  2026-01-02  2026-01-03  2026-01-04  2026-01-05  2026-01-06  2026-01-07
+item                                                                                                
+Basmati Rice 5kg          67          68          84          85          70          71          69
+Bread                    163         164         201         206         169         170         166
+Chocolates                80          85         106         101          83          84          83
+Cooking Oil 1L           103          99         111         115         104         103         103
+Eggs (12 pack)           132         133         163         166         138         137         135
+Ice Cream                 26          29          42          43          29          27          28
+Milk (1L)                242         242         275         286         252         249         249
+Soft Drink 2L             81          83         106         108          83          82          82

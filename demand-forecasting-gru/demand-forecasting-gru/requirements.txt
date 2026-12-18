@@ -1,0 +1,5 @@
+torch
+numpy
+pandas
+matplotlib
+kaggle   # only needed for --kaggle auto-download
